@@ -634,5 +634,38 @@ $EndComp
 Wire Wire Line
 	1125 675  1250 675 
 Wire Wire Line
-	825  675  925  675 
+	825  675  875  675 
+$Comp
+L Device:SPARK_GAP E1
+U 1 1 604AA4BD
+P 1075 1125
+F 0 "E1" V 1029 1178 50  0000 L CNN
+F 1 "SPARK_GAP" V 1120 1178 50  0000 L CNN
+F 2 "0_eurocad:SparkGap-0.3mm" H 1075 1055 50  0001 C CNN
+F 3 "~" V 1075 1125 50  0001 C CNN
+	1    1075 1125
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 604AB475
+P 1075 1325
+AR Path="/5B70BF95/604AB475" Ref="#PWR?"  Part="1" 
+AR Path="/604AB475" Ref="#PWR0107"  Part="1" 
+F 0 "#PWR0107" H 1075 1075 50  0001 C CNN
+F 1 "GND" H 1080 1152 50  0000 C CNN
+F 2 "" H 1075 1325 50  0001 C CNN
+F 3 "" H 1075 1325 50  0001 C CNN
+	1    1075 1325
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1075 925  1075 800 
+Wire Wire Line
+	1075 800  875  800 
+Wire Wire Line
+	875  800  875  675 
+Connection ~ 875  675 
+Wire Wire Line
+	875  675  925  675 
 $EndSCHEMATC

@@ -43,7 +43,7 @@ F 3 "~" H 3950 2100 50  0001 C CNN
 $EndComp
 Text GLabel 2975 2300 0    50   Input ~ 0
 RESET
-Text GLabel 2975 2100 0    50   Input ~ 0
+Text GLabel 3000 2100 0    50   Input ~ 0
 USART1_SCK
 Text GLabel 2975 2200 0    50   Input ~ 0
 USART1_CS
@@ -61,15 +61,15 @@ $EndComp
 $Comp
 L Device:R_Small R3
 U 1 1 5B84FC8C
-P 3125 1300
-F 0 "R3" H 3066 1254 50  0000 R CNN
-F 1 "3.3k" H 3066 1345 50  0000 R CNN
-F 2 "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" H 3125 1300 50  0001 C CNN
-F 3 "~" H 3125 1300 50  0001 C CNN
-	1    3125 1300
+P 3125 1100
+F 0 "R3" H 3066 1054 50  0000 R CNN
+F 1 "3.3k" H 3066 1145 50  0000 R CNN
+F 2 "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" H 3125 1100 50  0001 C CNN
+F 3 "~" H 3125 1100 50  0001 C CNN
+	1    3125 1100
 	-1   0    0    1   
 $EndComp
-Text GLabel 3125 1200 1    50   Input ~ 0
+Text GLabel 3125 1000 1    50   Input ~ 0
 3.3V
 Wire Wire Line
 	3625 1800 3625 1900
@@ -90,4 +90,8 @@ Wire Wire Line
 	3125 2100 3750 2100
 Wire Wire Line
 	3750 2300 2975 2300
+Wire Wire Line
+	3125 1400 3125 1200
+Text Label 3125 1325 0    50   ~ 0
+I2C_PULLUP
 $EndSCHEMATC

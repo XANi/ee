@@ -13,10 +13,10 @@ Comment2 ""
 Comment3 ""
 Comment4 ""
 $EndDescr
-Text GLabel 2925 900  1    50   Input ~ 0
+Text GLabel 7025 3350 2    50   Input ~ 0
 3.3V
 $Comp
-L leaflet-rescue:EFM32HG322F64G-B-QFP48-SiliconLabslib U3
+L SiliconLabslib:EFM32HG322F64G-B-QFP48 U3
 U 1 1 5B7BE455
 P 3050 2750
 F 0 "U3" H 2400 4250 50  0000 C CNN
@@ -308,8 +308,6 @@ Wire Wire Line
 	6600 3800 7000 3800
 Text GLabel 5650 5150 2    50   Input ~ 0
 AUX2_3.3V
-Text GLabel 7650 4700 1    50   Input ~ 0
-AUX2_3.3V
 Text GLabel 5650 3900 2    50   Input ~ 0
 OUT_OD2
 Text Notes 4900 5450 0    50   ~ 0
@@ -538,20 +536,18 @@ $EndComp
 $Comp
 L power:GND #PWR016
 U 1 1 5B9BD564
-P 2025 3875
-F 0 "#PWR016" H 2025 3625 50  0001 C CNN
-F 1 "GND" H 2030 3702 50  0000 C CNN
-F 2 "" H 2025 3875 50  0001 C CNN
-F 3 "" H 2025 3875 50  0001 C CNN
-	1    2025 3875
-	-1   0    0    1   
+P 2025 4050
+F 0 "#PWR016" H 2025 3800 50  0001 C CNN
+F 1 "GND" H 2030 3877 50  0000 C CNN
+F 2 "" H 2025 4050 50  0001 C CNN
+F 3 "" H 2025 4050 50  0001 C CNN
+	1    2025 4050
+	0    -1   -1   0   
 $EndComp
 Wire Wire Line
 	1300 3850 1300 4075
 Wire Wire Line
 	1300 4075 1150 4075
-Wire Wire Line
-	2025 3875 2025 4050
 Wire Wire Line
 	2025 4050 1875 4050
 Text GLabel 3950 1750 2    50   Input ~ 0
@@ -626,4 +622,178 @@ Wire Wire Line
 	4200 900  3575 900 
 Wire Wire Line
 	7200 3800 8150 3800
+Text GLabel 1150 4175 2    50   Input ~ 0
+USART1_SCK
+Text GLabel 1150 4275 2    50   Input ~ 0
+USART1_CS
+Wire Wire Line
+	5400 4900 5500 4900
+Text GLabel 1150 4375 2    50   Input ~ 0
+OUT_OD1
+Text GLabel 1150 4675 2    50   Input ~ 0
+OUT_OD2
+Text GLabel 1150 4475 2    50   Input ~ 0
+AUX1_3.3V
+Text GLabel 1150 4575 2    50   Input ~ 0
+AUX2_3.3V
+Text GLabel 7650 4700 1    50   Input ~ 0
+AUX1_3.3V
+Text GLabel 3950 2850 2    50   Input ~ 0
+PE10
+Text GLabel 3950 2950 2    50   Input ~ 0
+PE11
+Text GLabel 3950 3050 2    50   Input ~ 0
+PE12
+Text GLabel 3950 3150 2    50   Input ~ 0
+PE13
+Text GLabel 1150 4875 2    50   Input ~ 0
+PE10
+Text GLabel 1150 4975 2    50   Input ~ 0
+PE11
+Text GLabel 1150 5075 2    50   Input ~ 0
+PE12
+Text GLabel 1150 5175 2    50   Input ~ 0
+PE13
+Text GLabel 1150 4775 2    50   Input ~ 0
+3.3V
+Text GLabel 2150 2050 0    50   Input ~ 0
+PA1
+Text GLabel 1150 5275 2    50   Input ~ 0
+PA1
+Text GLabel 1875 4250 2    50   Input ~ 0
+USART0_CLK
+Text GLabel 1875 4150 2    50   Input ~ 0
+USART0_CS
+Text GLabel 2150 2800 0    50   Input ~ 0
+PB11
+Text GLabel 1875 4350 2    50   Input ~ 0
+PB11
+Text GLabel 2150 2450 0    50   Input ~ 0
+PA10
+Text GLabel 2150 2350 0    50   Input ~ 0
+PA9
+Text GLabel 2150 2250 0    50   Input ~ 0
+PA8
+Text GLabel 1875 4450 2    50   Input ~ 0
+PA10
+Text GLabel 1875 4550 2    50   Input ~ 0
+PA9
+Text GLabel 1875 4650 2    50   Input ~ 0
+PA8
+Text GLabel 1875 4750 2    50   Input ~ 0
+USART0_RX_MISO
+Text GLabel 2150 3550 0    50   Input ~ 0
+PC4
+Text GLabel 2150 3450 0    50   Input ~ 0
+PC3
+Text GLabel 2150 3350 0    50   Input ~ 0
+PC2
+Text GLabel 1875 4950 2    50   Input ~ 0
+PC4
+Text GLabel 1875 5050 2    50   Input ~ 0
+PC3
+Text GLabel 1875 5150 2    50   Input ~ 0
+PC2
+Text GLabel 1875 4850 2    50   Input ~ 0
+USART0_TX_MOSI
+Text GLabel 1875 5250 2    50   Input ~ 0
+I2C_SCL
+Text GLabel 1875 5350 2    50   Input ~ 0
+I2C_SDA
+Text GLabel 1150 5375 2    50   Input ~ 0
+3.3V
+$Comp
+L Device:C_Small C11
+U 1 1 60656EC7
+P 6450 1525
+F 0 "C11" H 6358 1571 50  0000 R CNN
+F 1 "100n" H 6358 1480 50  0000 R CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" H 6450 1525 50  0001 C CNN
+F 3 "~" H 6450 1525 50  0001 C CNN
+	1    6450 1525
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	6450 1625 6450 1750
+Wire Wire Line
+	6450 1750 6025 1750
+Connection ~ 6025 1750
+Text GLabel 6450 1425 1    50   Input ~ 0
+AUX1_3.3V
+Text GLabel 2150 3650 0    50   Input ~ 0
+PC8
+Text GLabel 2150 3750 0    50   Input ~ 0
+PC9
+Text GLabel 2150 3850 0    50   Input ~ 0
+PC10
+Text GLabel 7025 2775 2    50   Input ~ 0
+PC8
+Text GLabel 7025 2875 2    50   Input ~ 0
+PC9
+Text GLabel 7025 2975 2    50   Input ~ 0
+PC10
+Text GLabel 3950 2450 2    50   Input ~ 0
+PD4
+Text GLabel 7025 2375 2    50   Input ~ 0
+PD4
+Text GLabel 7025 2575 2    50   Input ~ 0
+USART1_RX_MISO
+Text GLabel 7025 2675 2    50   Input ~ 0
+USART1_TX_MOSI
+$Comp
+L Connector:Conn_01x07_Male J1
+U 1 1 6066EB9E
+P 6825 2675
+F 0 "J1" H 6933 3156 50  0000 C CNN
+F 1 "Conn_01x06_Male" H 6933 3065 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical" H 6825 2675 50  0001 C CNN
+F 3 "~" H 6825 2675 50  0001 C CNN
+	1    6825 2675
+	1    0    0    -1  
+$EndComp
+Text GLabel 3950 2550 2    50   Input ~ 0
+PD5
+Text GLabel 7025 2475 2    50   Input ~ 0
+PD5
+Text GLabel 6475 5750 0    50   Input ~ 0
+PB11
+$Comp
+L Device:Jumper_NO_Small JP2
+U 1 1 60722013
+P 6775 5750
+F 0 "JP2" H 6775 5935 50  0000 C CNN
+F 1 "Jumper_NO_Small" H 6775 5844 50  0000 C CNN
+F 2 "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm" H 6775 5750 50  0001 C CNN
+F 3 "~" H 6775 5750 50  0001 C CNN
+	1    6775 5750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7150 5750 6875 5750
+Wire Wire Line
+	6675 5750 6475 5750
+$Comp
+L Connector:Conn_01x02_Male PWR1
+U 1 1 6046A2F0
+P 6825 3250
+F 0 "PWR1" H 6933 3431 50  0000 C CNN
+F 1 "Conn_01x02_Male" H 6933 3340 50  0000 C CNN
+F 2 "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical" H 6825 3250 50  0001 C CNN
+F 3 "~" H 6825 3250 50  0001 C CNN
+	1    6825 3250
+	1    0    0    -1  
+$EndComp
+Text GLabel 2925 900  1    50   Input ~ 0
+3.3V
+$Comp
+L power:GND #PWR0103
+U 1 1 6047B63F
+P 7025 3250
+F 0 "#PWR0103" H 7025 3000 50  0001 C CNN
+F 1 "GND" H 7030 3077 50  0000 C CNN
+F 2 "" H 7025 3250 50  0001 C CNN
+F 3 "" H 7025 3250 50  0001 C CNN
+	1    7025 3250
+	0    -1   -1   0   
+$EndComp
 $EndSCHEMATC

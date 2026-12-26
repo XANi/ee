@@ -1,4 +1,4 @@
-update=Sun 07 Mar 2021 17:41:00 CET
+update=Fri 12 Mar 2021 17:58:49 CET
 last_client=kicad
 [general]
 version=1
@@ -54,7 +54,7 @@ OthersTextSizeH=1
 OthersTextSizeThickness=0.15
 OthersTextItalic=0
 OthersTextUpright=1
-SolderMaskClearance=0.2
+SolderMaskClearance=0.05
 SolderMaskMinWidth=0
 SolderPasteClearance=0
 SolderPasteRatio=-0
