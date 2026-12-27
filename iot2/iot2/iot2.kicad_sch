@@ -462,6 +462,269 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x04_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04_Pin"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_Pin_1_1"
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
 				(offset 1.016)
@@ -2880,6 +3143,183 @@
 				)
 			)
 			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -8929,6 +9369,32 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Optional, \nfor long input/\nhigh H cable"
+		(exclude_from_sim no)
+		(at 43.434 138.684 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "38a4bcef-8e49-4b0c-bd36-b80e84417b11")
+	)
+	(text "Must not have internal pullup on by default\n"
+		(exclude_from_sim no)
+		(at 176.784 40.386 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7d8afa5c-f8a9-4ce1-906d-3e6f28dfb6aa")
+	)
+	(junction
+		(at 39.37 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06752cfc-4c9b-49c5-96a6-435a34ee7b64")
+	)
 	(junction
 		(at 49.53 78.74)
 		(diameter 0)
@@ -9108,6 +9574,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c60b66f7-a3e4-49e1-b924-902c9290ae1e")
+	)
+	(junction
+		(at 48.26 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "caa6c473-9e0e-4e42-9e1a-a672e63e6326")
 	)
 	(junction
 		(at 133.35 118.11)
@@ -9420,6 +9892,16 @@
 			(type default)
 		)
 		(uuid "23bce683-efc1-4c44-9382-4660552ce07a")
+	)
+	(wire
+		(pts
+			(xy 48.26 124.46) (xy 48.26 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "251b5865-f5dc-4b08-af5d-a1bd2a0d8787")
 	)
 	(wire
 		(pts
@@ -9863,6 +10345,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 124.46) (xy 52.07 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6649c017-cc74-4953-bcb1-e9239d6a70a9")
+	)
+	(wire
+		(pts
 			(xy 214.63 74.93) (xy 219.71 74.93)
 		)
 		(stroke
@@ -10103,6 +10595,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 134.62) (xy 48.26 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "918645ad-9098-4b15-a191-c54c0cb8e8c4")
+	)
+	(wire
+		(pts
 			(xy 60.96 186.69) (xy 63.5 186.69)
 		)
 		(stroke
@@ -10113,7 +10615,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 124.46) (xy 55.88 124.46)
+			(xy 59.69 124.46) (xy 63.5 124.46)
 		)
 		(stroke
 			(width 0)
@@ -10523,7 +11025,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 124.46) (xy 44.45 124.46)
+			(xy 39.37 124.46) (xy 48.26 124.46)
 		)
 		(stroke
 			(width 0)
@@ -10945,6 +11447,30 @@
 			)
 		)
 	)
+	(global_label "SDA"
+		(shape input)
+		(at 234.95 130.81 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2a225616-3b60-4a3f-a4bb-770f0636f8fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.3967 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "USB_D+"
 		(shape input)
 		(at 130.81 92.71 0)
@@ -10969,9 +11495,9 @@
 			)
 		)
 	)
-	(global_label "IO26"
+	(global_label "IO5"
 		(shape input)
-		(at 173.99 43.18 180)
+		(at 173.99 45.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10979,9 +11505,9 @@
 			)
 			(justify right)
 		)
-		(uuid "3400e98c-8e4a-4d5a-b925-1ae8baf9098a")
+		(uuid "35f7b30d-e255-4c86-b30d-4c7e55bda76a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.6505 43.18 0)
+			(at 167.86 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11043,7 +11569,7 @@
 	)
 	(global_label "RX{slash}IO12"
 		(shape input)
-		(at 135.89 146.05 90)
+		(at 120.65 146.05 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11053,7 +11579,7 @@
 		)
 		(uuid "4e91463a-ed76-4359-8124-4a18af5ff43b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 134.9005 90)
+			(at 120.65 134.9005 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11259,7 +11785,7 @@
 	)
 	(global_label "VIN"
 		(shape input)
-		(at 55.88 124.46 0)
+		(at 63.5 124.46 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11269,7 +11795,7 @@
 		)
 		(uuid "5c84eef2-0e28-430b-9438-d0311816dac2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.8891 124.46 0)
+			(at 69.5091 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11462,6 +11988,30 @@
 		(uuid "6fda2b68-89a6-4950-bf1a-6de4df15d5cd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 166.59 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IO26"
+		(shape input)
+		(at 173.99 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "71823cbf-559c-4de1-8100-7acdbb8ae51f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.6505 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11713,6 +12263,30 @@
 			)
 		)
 	)
+	(global_label "SPI_BOOT"
+		(shape input)
+		(at 109.22 177.8 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "928b6289-f90b-4255-8eb1-b87889ead904")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 165.8643 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "NPN1"
 		(shape input)
 		(at 177.8 43.18 0)
@@ -11758,30 +12332,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "IO2"
-		(shape input)
-		(at 173.99 45.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "96a46102-120b-43e1-b5f5-4c9790d35667")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.86 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -12219,7 +12769,7 @@
 	)
 	(global_label "TX{slash}IO11"
 		(shape input)
-		(at 120.65 146.05 90)
+		(at 135.89 146.05 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12229,7 +12779,7 @@
 		)
 		(uuid "cf69fb4d-d55b-4dd6-8f83-4db001c09b2c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.65 135.2029 90)
+			(at 135.89 135.2029 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12313,19 +12863,19 @@
 			)
 		)
 	)
-	(global_label "UART_BOOT"
+	(global_label "SCL"
 		(shape input)
-		(at 109.22 177.8 90)
+		(at 234.95 133.35 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "d6ceae8b-2a2c-432d-8d4e-28b239d2a8d2")
+		(uuid "dc0e8f53-bba9-42bc-b44c-2f7d1eceb8ac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 164.2919 90)
+			(at 228.4572 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12333,7 +12883,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -13248,6 +13798,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 234.95 138.43 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a3ff759-8981-40e2-a03a-b3030a073dfe")
+		(property "Reference" "#PWR049"
+			(at 238.76 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 231.775 138.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 234.95 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10ea5e4f-347d-4fee-bc4e-1aff44e55b9f")
+		)
+		(instances
+			(project "iot2"
+				(path "/4c7d0c9c-0419-413b-8baa-af054b9b65ac"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 55.88 189.23 180)
 		(unit 1)
@@ -13880,6 +14509,99 @@
 			(project "iot2"
 				(path "/4c7d0c9c-0419-413b-8baa-af054b9b65ac"
 					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 48.26 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "16433b21-9d67-412d-b16a-26e1baa5230c")
+		(property "Reference" "C17"
+			(at 51.181 128.7088 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47uF 50V"
+			(at 51.181 131.1331 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+			(at 49.2252 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 48.26 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C72523"
+			(at 48.26 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f09850cc-8a87-426c-85a3-b2c915fc3d6c")
+		)
+		(pin "2"
+			(uuid "d5469197-1f94-4468-a4a6-9f39aa28432c")
+		)
+		(instances
+			(project "iot2"
+				(path "/4c7d0c9c-0419-413b-8baa-af054b9b65ac"
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -17249,7 +17971,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:Schottky,SS34")
-		(at 48.26 124.46 90)
+		(at 55.88 124.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17260,7 +17982,7 @@
 		(fields_autoplaced yes)
 		(uuid "69ac2a06-03c0-4afb-9af3-35c403e2854f")
 		(property "Reference" "D2"
-			(at 48.5775 119.8019 90)
+			(at 56.1975 119.8019 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17270,7 +17992,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 48.5775 121.8481 90)
+			(at 56.1975 121.8481 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17280,7 +18002,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 48.26 126.238 90)
+			(at 55.88 126.238 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17291,7 +18013,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407101107_MDD-Microdiode-Semiconductor-SS34_C8678.pdf"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17302,7 +18024,7 @@
 			)
 		)
 		(property "Description" "40V Independent Type 3A 550mV@3A SMA(DO-214AC) Schottky Diodes ROHS"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17313,7 +18035,7 @@
 			)
 		)
 		(property "LCSC" "C8678"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17324,7 +18046,7 @@
 			)
 		)
 		(property "Stock" "1971586"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17335,7 +18057,7 @@
 			)
 		)
 		(property "Price" "0.030USD"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17346,7 +18068,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17357,7 +18079,7 @@
 			)
 		)
 		(property "Minimum Qty" "5"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17368,7 +18090,7 @@
 			)
 		)
 		(property "Attrition Qty" "8"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17379,7 +18101,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17390,7 +18112,7 @@
 			)
 		)
 		(property "Category" "Diodes,Schottky Barrier Diodes (SBD)"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17401,7 +18123,7 @@
 			)
 		)
 		(property "Manufacturer" "MDD（Microdiode Electronics）"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17412,7 +18134,7 @@
 			)
 		)
 		(property "Part" "SS34"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17423,7 +18145,7 @@
 			)
 		)
 		(property "Rectified Current" "3A"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17434,7 +18156,7 @@
 			)
 		)
 		(property "Forward Voltage (Vf@If)" "550mV@3A"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17445,7 +18167,7 @@
 			)
 		)
 		(property "Reverse Voltage (Vr)" "40V"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17456,7 +18178,7 @@
 			)
 		)
 		(property "Diode Configuration" "Independent Type"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17467,7 +18189,7 @@
 			)
 		)
 		(property "Reverse Leakage Current (Ir)" "500uA@40V"
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17478,7 +18200,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 48.26 124.46 0)
+			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18304,6 +19026,105 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 240.03 135.89 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7120df9f-0b09-44f0-aa5d-c4c22d2a25b2")
+		(property "Reference" "J4"
+			(at 240.7412 133.4078 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x04_Pin"
+			(at 240.7412 135.8321 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "f697b982-e8d4-4cbb-b1fc-27bc927ab730")
+		)
+		(pin "2"
+			(uuid "f4fb0805-24c6-411a-ba84-dba62cdcea3b")
+		)
+		(pin "3"
+			(uuid "547a3ad4-9215-4ffc-a31c-350ee69ea986")
+		)
+		(pin "1"
+			(uuid "5fb0aa4f-5474-4573-8f62-841b76de4a4b")
+		)
+		(instances
+			(project "iot2"
+				(path "/4c7d0c9c-0419-413b-8baa-af054b9b65ac"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 201.93 34.29 270)
 		(unit 1)
@@ -18548,6 +19369,85 @@
 			(project "iot2"
 				(path "/4c7d0c9c-0419-413b-8baa-af054b9b65ac"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 234.95 135.89 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e06ebc1-6269-413f-9c2c-4335f56a5602")
+		(property "Reference" "#PWR048"
+			(at 228.6 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 231.7751 135.89 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 234.95 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60f02284-f0ab-4167-87e4-bac09a7c3353")
+		)
+		(instances
+			(project "iot2"
+				(path "/4c7d0c9c-0419-413b-8baa-af054b9b65ac"
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -18919,7 +19819,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "84382fa2-9184-4fe5-8feb-71853102cf50")
 		(property "Reference" "#PWR07"
 			(at 219.71 142.24 0)
@@ -18933,7 +19832,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 140.0231 0)
+			(at 219.964 140.208 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21050,7 +21949,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C51950749"
+		(property "LCSC Part" "C54951859"
 			(at 111.76 138.43 0)
 			(hide yes)
 			(show_name no)

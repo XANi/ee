@@ -78,10 +78,6 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|80909000|85520000|98ce04cc-8f04-4299-b8ab-be11f03cefb4|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
-          ""
-        ],
-        [
           "courtyards_overlap|86067000|64321000|1c98c7fa-4e5a-4fc0-ab60-230d04632848|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
           ""
         ],
@@ -150,7 +146,7 @@
           ""
         ],
         [
-          "silk_edge_clearance|94809000|87185869|02e15e44-d24b-4ec2-a47b-b4a6b91e1492|22d3d4b1-b8a1-40ab-8f15-8dd3bea4d8ad",
+          "starved_thermal|45000000|98020000|439c8743-24bb-490e-9abe-e2e5d591570c|52436653-8da2-406d-b03d-ad33a73ec9ec|F.Cu",
           ""
         ]
       ],
@@ -197,7 +193,7 @@
         "padstack": "warning",
         "pth_inside_courtyard": "error",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
+        "silk_edge_clearance": "ignore",
         "silk_over_copper": "warning",
         "silk_overlap": "ignore",
         "skew_out_of_range": "error",
@@ -1114,7 +1110,7 @@
         "uuid": "4c7d0c9c-0419-413b-8baa-af054b9b65ac"
       }
     ],
-    "used_designators": "#PWR1-46,C1-17,D1-8,H1-9,J1-8,L1,Q1-3,R1-13,S1-2,U1-3",
+    "used_designators": "#PWR1-49,C1-17,D1-8,H1-9,J1-8,L1,Q1-3,R1-13,S1-2,U1-3",
     "variants": []
   },
   "sheets": [
