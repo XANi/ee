@@ -76,7 +76,84 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|80909000|85520000|98ce04cc-8f04-4299-b8ab-be11f03cefb4|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
+          ""
+        ],
+        [
+          "courtyards_overlap|86067000|64321000|1c98c7fa-4e5a-4fc0-ab60-230d04632848|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
+          ""
+        ],
+        [
+          "hole_clearance|45742000|108892000|717f7741-3800-4642-bc94-44ef8f6be14c|2d931f34-2136-4dc4-8de4-72dcf70fc9b1",
+          ""
+        ],
+        [
+          "hole_clearance|45742000|108892000|b6a1f242-70e8-41be-83cd-345264bdf2a2|2d931f34-2136-4dc4-8de4-72dcf70fc9b1",
+          ""
+        ],
+        [
+          "hole_clearance|45742000|114992000|3c38db99-7b47-429b-8ebe-c440039b16ce|88e7a145-5fc6-4925-a53c-6a3b66429724",
+          ""
+        ],
+        [
+          "hole_clearance|45742000|114992000|d0f4f5c2-65aa-4b53-b609-1ffa4739ede1|88e7a145-5fc6-4925-a53c-6a3b66429724",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|86614000|68406000|4939ac4c-b4f7-489d-bd77-24df67cc2613|1c98c7fa-4e5a-4fc0-ab60-230d04632848",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|86614000|73486000|32c4f756-6505-49c2-aeb3-36f59007c10d|1c98c7fa-4e5a-4fc0-ab60-230d04632848",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|86614000|78566000|4490df37-e34b-4898-99f3-7d281af7ca66|1c98c7fa-4e5a-4fc0-ab60-230d04632848",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|86614000|83646000|d96e01d8-de42-402d-9a37-55ca8352a851|1c98c7fa-4e5a-4fc0-ab60-230d04632848",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|86614000|88726000|c1d2f059-ab06-495e-b466-32fc618eaa2c|1c98c7fa-4e5a-4fc0-ab60-230d04632848",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|89662000|66566000|1c3d77ee-f331-43cc-abc6-57083d6244fb|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|89662000|70066000|8483c03e-7eee-43a3-adbe-f9f5dac2a8c4|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|89662000|73566000|24034d53-0579-4cb5-bef4-93f92f269f0c|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|89662000|77066000|e82f4d7b-be03-480f-ac4d-573114b37b2c|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|89662000|80566000|26f24e07-50fb-41fb-92b5-33e1cd1ff169|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|89662000|84066000|d91ebecb-83fa-4263-8a16-19c57a6b23ba|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|89662000|87566000|913b5858-b5a4-41a2-89a9-fd7e13f51a53|c70c6226-d870-4cb5-8bc2-b35ca76cf9f4",
+          ""
+        ],
+        [
+          "silk_edge_clearance|94809000|87185869|02e15e44-d24b-4ec2-a47b-b4a6b91e1492|22d3d4b1-b8a1-40ab-8f15-8dd3bea4d8ad",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -122,7 +199,7 @@
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
@@ -286,7 +363,32 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_not_connected|1651000|1473200|9c0ecb25-3a0d-48fc-ae25-d3c3b5d1700a|00000000-0000-0000-0000-000000000000|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|",
+        ""
+      ],
+      [
+        "pin_not_connected|469900|927100|c7cff150-f6a6-49ea-8298-814d96e38c88|00000000-0000-0000-0000-000000000000|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|",
+        ""
+      ],
+      [
+        "pin_not_connected|469900|952500|1ee35b16-6a44-4b2e-bfc5-eabe86cc159a|00000000-0000-0000-0000-000000000000|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|",
+        ""
+      ],
+      [
+        "pin_not_connected|977900|812800|17f4d83e-855e-4121-a0d4-1cc5dd298a51|00000000-0000-0000-0000-000000000000|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|",
+        ""
+      ],
+      [
+        "pin_not_connected|977900|838200|d936fcdc-3036-4887-a406-5c4ffb0a29a9|00000000-0000-0000-0000-000000000000|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|",
+        ""
+      ],
+      [
+        "pin_not_connected|977900|863600|6edd9d25-b716-44ac-80a6-160105f83b25|00000000-0000-0000-0000-000000000000|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|/4c7d0c9c-0419-413b-8baa-af054b9b65ac|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -493,7 +595,7 @@
       "pin_not_connected": "error",
       "pin_not_driven": "error",
       "pin_to_pin": "warning",
-      "power_pin_not_driven": "error",
+      "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
@@ -697,7 +799,7 @@
           "group_by": false,
           "label": "MPN",
           "name": "MPN",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -709,7 +811,7 @@
           "group_by": false,
           "label": "LCSC Part",
           "name": "LCSC Part",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -841,7 +943,7 @@
           "group_by": false,
           "label": "LCSC",
           "name": "LCSC",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -865,6 +967,102 @@
           "group_by": false,
           "label": "Sim.Device",
           "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Strike Gundam",
+          "name": "Strike Gundam",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Switch Height",
+          "name": "Switch Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Switch Length",
+          "name": "Switch Length",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Switch Width",
+          "name": "Switch Width",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Circuit",
+          "name": "Circuit",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Pin Style",
+          "name": "Pin Style",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Operating Force",
+          "name": "Operating Force",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mechanical Life",
+          "name": "Mechanical Life",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Voltage Rating (Dc)",
+          "name": "Voltage Rating (Dc)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "With Lamp",
+          "name": "With Lamp",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Operating Temperature",
+          "name": "Operating Temperature",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Insulation Resistance",
+          "name": "Insulation Resistance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Actuator/Cap Color",
+          "name": "Actuator/Cap Color",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mounting Style",
+          "name": "Mounting Style",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Actuator Style",
+          "name": "Actuator Style",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Contact Current",
+          "name": "Contact Current",
           "show": false
         }
       ],
@@ -916,7 +1114,7 @@
         "uuid": "4c7d0c9c-0419-413b-8baa-af054b9b65ac"
       }
     ],
-    "used_designators": "#PWR1-46,C1-16,D1-7,H1-9,J1-8,L1,Q1-3,R1-13,S1-2,U1-3",
+    "used_designators": "#PWR1-46,C1-17,D1-8,H1-9,J1-8,L1,Q1-3,R1-13,S1-2,U1-3",
     "variants": []
   },
   "sheets": [
