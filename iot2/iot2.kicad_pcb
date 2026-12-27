@@ -3790,7 +3790,7 @@
 				)
 			)
 		)
-		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -20019,6 +20019,18 @@
 		(at 57.26 80.14 0)
 		(layer "F.SilkS")
 		(uuid "55f051bf-f6de-417d-bb6e-e75a7e1e7ef9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "JLCJLCJLCJLC"
+		(at 69.088 131.572 0)
+		(layer "F.SilkS")
+		(uuid "d09625be-d491-4195-aada-c808be378521")
 		(effects
 			(font
 				(size 1 1)
